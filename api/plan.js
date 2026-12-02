@@ -27,7 +27,7 @@ export default async function handler(req) {
       },
       body: JSON.stringify({
         model: 'claude-sonnet-5-5',
-        max_tokens: 1200,
+                    max_tokens: 4000,
         system: body.system,
         messages: body.messages,
       }),
